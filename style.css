@@ -1,0 +1,289 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #160b27;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background: #29113e;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 3px 20px #0005;
+}
+
+.logo {
+  color: white;
+  text-decoration: none;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #c084fc;
+}
+
+nav {
+  display: flex;
+  gap: 17px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  transition: .3s;
+}
+
+nav a:hover {
+  color: #c084fc;
+}
+
+.menu-btn {
+  display: none;
+  background: #8125c5;
+  color: white;
+  border: none;
+  padding: 8px 13px;
+  border-radius: 8px;
+  font-size: 20px;
+}
+
+.hero {
+  min-height: 480px;
+  padding: 65px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+  background: linear-gradient(120deg,#351052,#1b0c2d);
+}
+
+.hero-content {
+  max-width: 580px;
+}
+
+.hello {
+  color: #d8b4fe;
+  letter-spacing: 2px;
+  font-size: 14px;
+}
+
+.hero h1 {
+  font-size: clamp(32px,5vw,55px);
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.hero h1 span {
+  color: #bd75f5;
+}
+
+.hero h2 {
+  font-size: 21px;
+  color: #ddd;
+  margin-bottom: 15px;
+}
+
+.intro {
+  color: #cfc5dc;
+  line-height: 1.8;
+}
+
+.photo-area {
+  width: 260px;
+  height: 310px;
+  flex-shrink: 0;
+  border: 3px solid #a855f7;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 0 35px #8b21cf88;
+}
+
+.photo-area img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.social {
+  margin-top: 22px;
+}
+
+.social a {
+  display: inline-block;
+  background: #8125c5;
+  color: white;
+  text-decoration: none;
+  padding: 12px 19px;
+  margin: 5px;
+  border-radius: 25px;
+  transition: .3s;
+}
+
+.social a:hover {
+  background: #b45bea;
+  transform: translateY(-3px);
+}
+
+section:not(.hero) {
+  padding: 65px 8%;
+  text-align: center;
+}
+
+.small-title {
+  color: #bb7bf3;
+  letter-spacing: 3px;
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+.section-title {
+  color: #d8b4fe;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.card {
+  background: linear-gradient(145deg,#301747,#21102f);
+  border: 1px solid #573477;
+  padding: 28px;
+  border-radius: 18px;
+  max-width: 650px;
+  margin: 15px auto;
+  box-shadow: 0 10px 30px #0003;
+}
+
+.card h3 {
+  color: #d8b4fe;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #ddd;
+  line-height: 1.8;
+}
+
+.emoji {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 15px;
+}
+
+.cards .card {
+  width: 100%;
+}
+
+.family-member {
+  background: #3a2050;
+  border-radius: 12px;
+  padding: 17px;
+  margin-top: 14px;
+}
+
+.family-member h3 {
+  margin-bottom: 5px;
+}
+
+.love {
+  color: #e0a7ff !important;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.memory-photo {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  margin: 22px auto 0;
+  border-radius: 15px;
+  border: 2px solid #a855f7;
+}
+
+footer {
+  background: #28113f;
+  padding: 35px 15px;
+  text-align: center;
+}
+
+footer h2 {
+  color: #c084fc;
+  margin-bottom: 12px;
+}
+
+footer p {
+  color: #cfc5dc;
+  margin: 8px;
+  font-size: 13px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width:750px) {
+
+  .navbar {
+    flex-wrap: wrap;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    text-align: center;
+    padding-top: 20px;
+    gap: 18px;
+  }
+
+  nav.show {
+    display: flex;
+  }
+
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 45px 6%;
+  }
+
+  .photo-area {
+    width: 210px;
+    height: 245px;
+  }
+
+  .intro {
+    max-width: 450px;
+    margin: auto;
+  }
+
+  section:not(.hero) {
+    padding: 50px 6%;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .section-title {
+    font-size: 27px;
+  }
+}
